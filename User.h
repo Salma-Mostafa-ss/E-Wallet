@@ -8,7 +8,7 @@
 using namespace std;
 
 
-class User : public Wallet {
+class User  {
     private:
     string username;
     string password;
