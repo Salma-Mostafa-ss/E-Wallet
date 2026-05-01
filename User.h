@@ -1,14 +1,14 @@
-#ifndef USER_H  // حماية من التكرار
+#ifndef USER_H  
 #define USER_H
 
 #include <iostream>
 #include <string>
-#include "Wallet.h" // السطر ده مهم جداً عشان يشوف كلاس المحفظة
+#include "Wallet.h" 
 
 using namespace std;
 
 
-class User {
+class User : public Wallet {
     private:
     string username;
     string password;
